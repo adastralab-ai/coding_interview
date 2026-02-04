@@ -1,3 +1,5 @@
+Hello
+
 # Backend Interview Assignment
 
 **Kafka Consumer in Go (`kafka-go`)**
